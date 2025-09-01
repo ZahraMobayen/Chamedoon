@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background"
+    tools:context=".NewTripActivity"
+    android:layoutDirection="rtl">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="40dp"
+            android:paddingBottom="40dp">
+
+            <!-- Main Container -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/mainContainer"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginEnd="24dp"
+                android:layout_marginTop="20dp"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp"
+                android:background="@drawable/glass_card_background"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="32dp"
+                    android:background="@drawable/glass_card_background">
+
+                    <!-- Logo Container -->
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/logoContainer"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        app:cardCornerRadius="40dp"
+                        app:cardElevation="8dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginBottom="16dp">
+
+                        <ImageView
+                            android:id="@+id/logoImageView"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/ic_launcher_foreground"
+                            android:background="@drawable/logo_gradient_background"
+                            android:scaleType="centerCrop" />
+
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- Title -->
+                    <TextView
+                        android:id="@+id/titleTextView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ثبت سفر جدید"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:layout_gravity="center_horizontal"
+                        android:textColor="#2D3748"
+                        android:shadowRadius="8"
+                        android:shadowDx="0"
+                        android:shadowDy="2"
+                        android:layout_marginBottom="32dp"/>
+
+                    <!-- Trip Name Input -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tripNameLayout"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="نام سفر (مثلا: سفر به شمال)"
+                        android:textColorHint="#4A5568"
+                        app:boxBackgroundColor="#33FCE7C8"
+                        app:boxStrokeColor="#F0A04B"
+                        app:boxStrokeWidth="2dp"
+                        app:boxCornerRadiusTopStart="16dp"
+                        app:boxCornerRadiusTopEnd="16dp"
+                        app:boxCornerRadiusBottomStart="16dp"
+                        app:boxCornerRadiusBottomEnd="16dp"
+                        app:hintTextColor="#4A5568"
+                        app:startIconDrawable="@drawable/ic_trip"
+                        app:startIconTint="#F0A04B"
+                        android:layoutDirection="rtl">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/tripNameInput"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="textCapWords"
+                            android:textColor="#2D3748"
+                            android:textColorHint="#4A5568"
+                            android:padding="16dp"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Destination Input -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/destinationLayout"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:hint="مقصد"
+
+                        android:textColorHint="#4A5568"
+                        app:boxBackgroundColor="#33FCE7C8"
+                        app:boxStrokeColor="#F0A04B"
+                        app:boxStrokeWidth="2dp"
+                        app:boxCornerRadiusTopStart="16dp"
+                        app:boxCornerRadiusTopEnd="16dp"
+                        app:boxCornerRadiusBottomStart="16dp"
+                        app:boxCornerRadiusBottomEnd="16dp"
+                        app:hintTextColor="#4A5568"
+                        app:startIconDrawable="@drawable/ic_location"
+                        app:startIconTint="#F0A04B"
+                        android:layoutDirection="rtl"
+                        app:endIconMode="custom"
+                        app:endIconDrawable="@drawable/ic_location_search"
+                        app:endIconContentDescription="انتخاب از مکان‌های ذخیره شده"
+                        app:helperText="مقصد را تایپ کنید یا از مکان‌های ذخیره شده انتخاب نمایید"
+
+                        >
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/destinationInput"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="textCapWords"
+                            android:textColor="#2D3748"
+                            android:textColorHint="#4A5568"
+                            android:padding="16dp"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+                    <!-- In activity_new_trip.xml, after destinationLayout -->
+
+                    <!-- Trip Category Section -->
+                    <TextView
+                        android:id="@+id/categoryLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:text="نوع سفر:"
+                        android:textSize="16sp"
+                        android:textColor="#2D3748"
+                        android:textStyle="bold"/>
+
+                    <RadioGroup
+                        android:id="@+id/categoryRadioGroup"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
+
+                        <RadioButton
+                            android:id="@+id/radioRecreational"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="تفریحی"
+                            android:checked="true"
+                            app:buttonTint="#F0A04B"/>
+
+                        <RadioButton
+                            android:id="@+id/radioWork"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="کاری"
+                            app:buttonTint="#F0A04B"/>
+
+                        <RadioButton
+                            android:id="@+id/radioPilgrimage"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="زیارتی"
+                            app:buttonTint="#F0A04B"/>
+                    </RadioGroup>
+                    <!-- Start Date -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="32dp"
+                        android:text="تاریخ شروع:"
+                        android:textSize="16sp"
+                        android:textColor="#2D3748"
+                        android:textStyle="bold"/>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="0dp"
+                        android:background="@drawable/glass_button_background">
+
+                        <TextView
+                            android:id="@+id/startDateText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/glass_button_background"
+                            android:padding="16dp"
+                            android:text="انتخاب کنید"
+                            android:textColor="#F0A04B"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:gravity="center_vertical"
+                            app:drawableEndCompat="@drawable/ic_calendar"
+                            app:drawableTint="#F0A04B" />
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- End Date -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:text="تاریخ پایان:"
+                        android:textSize="16sp"
+                        android:textColor="#2D3748"
+                        android:textStyle="bold"/>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="0dp"
+                        android:background="@drawable/glass_button_background">
+
+                        <TextView
+                            android:id="@+id/endDateText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/glass_button_background"
+                            android:padding="16dp"
+                            android:text="انتخاب کنید"
+                            android:textColor="#F0A04B"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:gravity="center_vertical"
+                            app:drawableEndCompat="@drawable/ic_calendar"
+                            app:drawableTint="#F0A04B" />
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- Travelers Section -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="32dp"
+                        android:text="همسفران:"
+                        android:textSize="16sp"
+                        android:textColor="#2D3748"
+                        android:textStyle="bold"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="8dp"
+                        android:gravity="center_vertical">
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/travelerNameLayout"
+                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginEnd="12dp"
+                            android:hint="نام همراه"
+                            android:textColorHint="#4A5568"
+                            app:boxBackgroundColor="#33FCE7C8"
+                            app:boxStrokeColor="#F0A04B"
+                            app:boxStrokeWidth="2dp"
+                            app:boxCornerRadiusTopStart="16dp"
+                            app:boxCornerRadiusTopEnd="16dp"
+                            app:boxCornerRadiusBottomStart="16dp"
+                            app:boxCornerRadiusBottomEnd="16dp"
+                            app:hintTextColor="#4A5568"
+                            app:startIconDrawable="@drawable/ic_person"
+                            app:startIconTint="#F0A04B"
+                            android:layoutDirection="rtl">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/travelerNameInput"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="textCapWords"
+                                android:textColor="#2D3748"
+                                android:textColorHint="#4A5568"
+                                android:padding="16dp"/>
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addTravelerBtn"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/gradient_button_background"
+                            android:padding="12dp"
+                            android:text="افزودن"
+                            android:textColor="#FFFFFF"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            app:backgroundTint="@null"
+                            app:cornerRadius="16dp"
+                            app:elevation="8dp"/>
+                    </LinearLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/travelersRecyclerView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        tools:listitem="@layout/traveler_item"/>
+
+                    <!-- Alarm Section -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="32dp"
+                        android:text="یادآور سفر:"
+                        android:textSize="16sp"
+                        android:textColor="#2D3748"
+                        android:textStyle="bold"/>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="0dp"
+                        android:background="@drawable/glass_button_background">
+
+                        <TextView
+                            android:id="@+id/alarmDateText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/glass_button_background"
+                            android:padding="16dp"
+                            android:text="فعال کردن یادآور"
+                            android:textColor="#F0A04B"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:gravity="center_vertical"
+                            app:drawableEndCompat="@drawable/ic_alarm"
+                            app:drawableTint="#F0A04B" />
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- Save Button -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/saveTripBtn"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="40dp"
+                        android:background="@drawable/gradient_button_background"
+                        android:padding="16dp"
+                        android:text="ذخیره سفر"
+                        android:textColor="#FFFFFF"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        app:backgroundTint="@null"
+                        app:cornerRadius="16dp"
+                        app:elevation="8dp"/>
+
+                    <!-- Progress Bar -->
+                    <ProgressBar
+                        android:id="@+id/progressBar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:visibility="gone"
+                        android:layout_marginTop="16dp"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

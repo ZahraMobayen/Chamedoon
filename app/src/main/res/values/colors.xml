@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#F0A04B</color>
+    <color name="colorPrimaryVariant">#E98011</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#03DAC5</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="primary_blue">#4facfe</color>
+    <color name="primary_blue_dark">#3A7BD5</color>
+    <color name="secondary_purple">#D17F26</color>
+    <color name="accent_pink">#CBF0A04B</color>
+
+    <color name="brand_orange">#F0A04B</color>
+
+
+    <color name="white_90">#E6FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_50">#80FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_10">#1AFFFFFF</color>
+
+
+    <color name="glass_white_20">#33FFFFFF</color>
+    <color name="glass_white_15">#26FFFFFF</color>
+    <color name="glass_white_10">#1AFFFFFF</color>
+    <color name="glass_white_5">#0DFFFFFF</color>
+
+
+    <color name="dark_background">#1a1a2e</color>
+    <color name="dark_surface">#16213e</color>
+
+
+    <color name="gradient_start">#667eea</color>
+    <color name="gradient_center">#FFC786</color>
+    <color name="gradient_end">#E7CCB9</color>
+
+
+    <color name="button_gradient_start">#4facfe</color>
+    <color name="button_gradient_end">#00f2fe</color>
+
+
+    <color name="success_green">#4CAF50</color>
+    <color name="error_red">#F44336</color>
+    <color name="warning_orange">#FF9800</color>
+    <color name="primary_warm">#FCE7C8</color>
+    <color name="primary_green">#B1C29E</color>
+    <color name="primary_yellow">#FADA7A</color>
+    <color name="primary_orange">#F0A04B</color>
+    <color name="text_primary">#2D3748</color>
+    <color name="text_secondary">#4A5568</color>
+    <color name="glass_white">#66FFFFFF</color>
+    <color name="glass_border">#80FFFFFF</color>
+
+    <color name="primary_light">#FCE7C8</color>
+    <color name="primary_sage">#B1C29E</color>
+
+    <!-- Glassmorphism Effects -->
+    <color name="nav_active">#F0A04B</color>
+    <color name="nav_inactive">#B1C29E</color>
+
+    <!-- In res/values/styles.xml or themes.xml -->
+
+    <!-- استایل سفارشی برای MaterialDatePicker -->
+    <style name="MyDatePickerTheme" parent="ThemeOverlay.MaterialComponents.MaterialCalendar">
+        <!-- رنگ اصلی هدر، روز انتخاب شده و دکمه "تایید" -->
+        <item name="colorPrimary">@color/brand_orange</item>
+        <!-- رنگ متن و آیکون‌ها روی رنگ اصلی (مثلاً عدد روز انتخاب شده) -->
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+</resources>

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "337103162010",
+    "firebase_url": "https://chamedoon-1930f-default-rtdb.firebaseio.com",
+    "project_id": "chamedoon-1930f",
+    "storage_bucket": "chamedoon-1930f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:337103162010:android:e54329ac441d0d1a14ed23",
+        "android_client_info": {
+          "package_name": "com.mbyn.chamedoon"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "337103162010-uplcedgdriicfe4qbmg6pcf1ep6kod5h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mbyn.chamedoon",
+            "certificate_hash": "087238b44895af2174aeb29eba987e5f1e4d728c"
+          }
+        },
+        {
+          "client_id": "337103162010-js2k3p7kgp0ott4enutq12rmqoranok3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKRpunijiC6kApT-EH9mBu8_pjsRYQoyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "337103162010-js2k3p7kgp0ott4enutq12rmqoranok3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

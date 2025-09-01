@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background"
+    android:padding="16dp">
+
+    <!-- Glass Card Container for RecyclerView -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="0dp"
+        android:background="@drawable/glass_card_background"
+        android:alpha="0.95">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/tripRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:padding="16dp"
+            android:paddingBottom="80dp"
+            android:background="@android:color/transparent"/>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- Empty State Container -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="8dp"
+        android:background="@drawable/glass_card_background"
+        android:visibility="gone"
+        android:id="@+id/emptyStateContainer">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="32dp"
+            android:gravity="center"
+            android:background="@drawable/glass_card_background">
+
+            <!-- Empty State Icon -->
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/ic_add"
+                android:layout_marginBottom="16dp"
+                android:alpha="0.6"
+                app:tint="#F0A04B" />
+
+            <TextView
+                android:id="@+id/emptyView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="هنوز سفری ثبت نکرده‌اید!\nبا دکمه + یک سفر جدید بسازید."
+                android:gravity="center"
+                android:textSize="16sp"
+                android:textColor="#2D3748"
+                android:lineSpacingExtra="4dp"
+                android:alpha="0.8"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>
