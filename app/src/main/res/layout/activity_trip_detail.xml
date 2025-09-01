@@ -69,7 +69,7 @@
             android:layout_height="wrap_content"
             android:padding="24dp">
 
-            <!-- Trip Info Card -->
+
             <androidx.cardview.widget.CardView
                 android:id="@+id/tripInfoCard"
                 android:layout_width="0dp"
@@ -150,7 +150,7 @@
 
             </androidx.cardview.widget.CardView>
 
-            <!-- Travelers Card -->
+
             <androidx.cardview.widget.CardView
                 android:id="@+id/travelersCard"
                 android:layout_width="0dp"
@@ -208,7 +208,7 @@
 
             </androidx.cardview.widget.CardView>
 
-            <!-- Alarm Card -->
+
             <androidx.cardview.widget.CardView
                 android:id="@+id/alarmCard"
                 android:layout_width="0dp"
@@ -355,7 +355,7 @@
 
             </androidx.cardview.widget.CardView>
 
-            <!-- Action Buttons -->
+
             <LinearLayout
                 android:id="@+id/actionButtons"
                 android:layout_width="0dp"

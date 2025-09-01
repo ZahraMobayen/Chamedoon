@@ -11,7 +11,7 @@
 
 
 
-    <!-- Main Container -->
+
     <androidx.cardview.widget.CardView
         android:id="@+id/mainContainer"
         android:layout_width="0dp"
@@ -35,7 +35,7 @@
             android:padding="32dp"
             android:background="@drawable/glass_card_background">
 
-            <!-- Logo Container -->
+
             <androidx.cardview.widget.CardView
                 android:id="@+id/logoContainer"
                 android:layout_width="100dp"
@@ -58,7 +58,7 @@
 
             </androidx.cardview.widget.CardView>
 
-            <!-- Title -->
+
             <TextView
                 android:id="@+id/titleTextView"
                 android:layout_width="wrap_content"
@@ -76,7 +76,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/logoContainer" />
 
-            <!-- Subtitle -->
+
             <TextView
                 android:id="@+id/subtitleTextView"
                 android:layout_width="wrap_content"
@@ -90,7 +90,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/titleTextView" />
 
-            <!-- Email Input -->
+
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/emailInputLayout"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
@@ -127,7 +127,7 @@
 
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Password Input -->
+
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/passwordInputLayout"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
@@ -178,7 +178,7 @@
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/passwordInputLayout" />
 
-            <!-- Divider -->
+
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/loginBtn"
                 android:layout_width="0dp"
@@ -212,7 +212,7 @@
                 app:layout_constraintTop_toBottomOf="@id/loginBtn" />
 
 
-            <!-- Google Login Button -->
+
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/googleLoginBtn"
                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
@@ -248,7 +248,7 @@
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@id/goToRegister"
                 app:layout_constraintTop_toTopOf="@id/goToRegister" />
-            <!-- Register Text -->
+
             <TextView
                 android:id="@+id/goToRegister"
                 android:layout_width="wrap_content"
@@ -266,7 +266,7 @@
                 app:layout_constraintTop_toBottomOf="@id/googleLoginBtn"
                 app:layout_constraintBottom_toBottomOf="parent" />
 
-            <!-- Register Clickable -->
+
 
 
         </androidx.constraintlayout.widget.ConstraintLayout>

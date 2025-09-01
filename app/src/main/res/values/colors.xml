@@ -57,17 +57,17 @@
     <color name="primary_light">#FCE7C8</color>
     <color name="primary_sage">#B1C29E</color>
 
-    <!-- Glassmorphism Effects -->
+
     <color name="nav_active">#F0A04B</color>
     <color name="nav_inactive">#B1C29E</color>
 
-    <!-- In res/values/styles.xml or themes.xml -->
 
-    <!-- استایل سفارشی برای MaterialDatePicker -->
+
+
     <style name="MyDatePickerTheme" parent="ThemeOverlay.MaterialComponents.MaterialCalendar">
-        <!-- رنگ اصلی هدر، روز انتخاب شده و دکمه "تایید" -->
+
         <item name="colorPrimary">@color/brand_orange</item>
-        <!-- رنگ متن و آیکون‌ها روی رنگ اصلی (مثلاً عدد روز انتخاب شده) -->
+
         <item name="colorOnPrimary">@color/white</item>
     </style>
 </resources>

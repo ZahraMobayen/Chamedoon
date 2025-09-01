@@ -7,7 +7,7 @@
     android:background="@drawable/gradient_background"
     tools:context=".RegisterActivity">
 
-    <!-- Main Container -->
+
     <androidx.cardview.widget.CardView
         android:id="@+id/mainContainer"
         android:layout_width="0dp"
@@ -31,7 +31,7 @@
             android:padding="32dp"
             android:background="@drawable/glass_card_background">
 
-            <!-- Logo Container -->
+
             <androidx.cardview.widget.CardView
                 android:id="@+id/logoContainer"
                 android:layout_width="100dp"
@@ -54,7 +54,7 @@
 
             </androidx.cardview.widget.CardView>
 
-            <!-- Title -->
+
             <TextView
                 android:id="@+id/titleTextView"
                 android:layout_width="wrap_content"
@@ -72,7 +72,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/logoContainer" />
 
-            <!-- Subtitle -->
+
             <TextView
                 android:id="@+id/subtitleTextView"
                 android:layout_width="wrap_content"
@@ -86,7 +86,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/titleTextView" />
 
-            <!-- Email Input -->
+
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/emailInputLayout"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
@@ -122,7 +122,7 @@
 
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Password Input -->
+
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/passwordInputLayout"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
@@ -159,7 +159,7 @@
 
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Password Confirm Input -->
+
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/passwordConfirmInputLayout"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
@@ -196,7 +196,7 @@
 
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Register Button -->
+
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/registerBtn"
                 android:layout_width="0dp"
@@ -215,7 +215,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/passwordConfirmInputLayout" />
 
-            <!-- Divider -->
+
             <View
                 android:id="@+id/divider"
                 android:layout_width="0dp"
@@ -229,7 +229,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/registerBtn" />
 
-            <!-- Google Register Button -->
+
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/googleRegisterBtn"
                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
@@ -252,7 +252,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/divider" />
 
-            <!-- Login Text Container -->
+
             <TextView
                 android:id="@+id/loginClickable"
                 android:layout_width="wrap_content"

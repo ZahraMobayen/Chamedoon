@@ -17,7 +17,7 @@
         android:background="@drawable/glass_card_background"
         android:padding="16dp">
 
-        <!-- Traveler Icon -->
+
         <androidx.cardview.widget.CardView
             android:id="@+id/travelerIconContainer"
             android:layout_width="40dp"
@@ -39,7 +39,7 @@
 
         </androidx.cardview.widget.CardView>
 
-        <!-- Traveler Name -->
+
         <TextView
             android:id="@+id/travelerNameTextView"
             android:layout_width="0dp"
@@ -56,7 +56,7 @@
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintBottom_toBottomOf="parent" />
 
-        <!-- Remove Button -->
+
         <com.google.android.material.button.MaterialButton
             android:id="@+id/removeTravelerBtn"
             style="@style/Widget.MaterialComponents.Button.TextButton"

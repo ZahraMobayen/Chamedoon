@@ -16,7 +16,7 @@
         android:padding="16dp"
         android:background="@drawable/glass_card_background">
 
-        <!-- Image Container with Glass Effect -->
+
         <androidx.cardview.widget.CardView
             android:id="@+id/imageContainer"
             android:layout_width="80dp"

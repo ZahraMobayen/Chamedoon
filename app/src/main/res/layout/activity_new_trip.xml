@@ -23,7 +23,7 @@
             android:paddingTop="40dp"
             android:paddingBottom="40dp">
 
-            <!-- Main Container -->
+
             <androidx.cardview.widget.CardView
                 android:id="@+id/mainContainer"
                 android:layout_width="0dp"
@@ -45,7 +45,7 @@
                     android:padding="32dp"
                     android:background="@drawable/glass_card_background">
 
-                    <!-- Logo Container -->
+
                     <androidx.cardview.widget.CardView
                         android:id="@+id/logoContainer"
                         android:layout_width="80dp"
@@ -65,7 +65,7 @@
 
                     </androidx.cardview.widget.CardView>
 
-                    <!-- Title -->
+
                     <TextView
                         android:id="@+id/titleTextView"
                         android:layout_width="wrap_content"
@@ -80,7 +80,7 @@
                         android:shadowDy="2"
                         android:layout_marginBottom="32dp"/>
 
-                    <!-- Trip Name Input -->
+
                     <com.google.android.material.textfield.TextInputLayout
                         android:id="@+id/tripNameLayout"
                         style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
@@ -110,7 +110,7 @@
                             android:padding="16dp"/>
                     </com.google.android.material.textfield.TextInputLayout>
 
-                    <!-- Destination Input -->
+
                     <com.google.android.material.textfield.TextInputLayout
                         android:id="@+id/destinationLayout"
                         style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
@@ -147,9 +147,9 @@
                             android:textColorHint="#4A5568"
                             android:padding="16dp"/>
                     </com.google.android.material.textfield.TextInputLayout>
-                    <!-- In activity_new_trip.xml, after destinationLayout -->
 
-                    <!-- Trip Category Section -->
+
+
                     <TextView
                         android:id="@+id/categoryLabel"
                         android:layout_width="wrap_content"
@@ -192,7 +192,7 @@
                             android:text="زیارتی"
                             app:buttonTint="#F0A04B"/>
                     </RadioGroup>
-                    <!-- Start Date -->
+
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -225,7 +225,7 @@
                             app:drawableTint="#F0A04B" />
                     </androidx.cardview.widget.CardView>
 
-                    <!-- End Date -->
+
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -258,7 +258,7 @@
                             app:drawableTint="#F0A04B" />
                     </androidx.cardview.widget.CardView>
 
-                    <!-- Travelers Section -->
+
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -328,7 +328,7 @@
                         android:layout_marginTop="12dp"
                         tools:listitem="@layout/traveler_item"/>
 
-                    <!-- Alarm Section -->
+
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -361,7 +361,7 @@
                             app:drawableTint="#F0A04B" />
                     </androidx.cardview.widget.CardView>
 
-                    <!-- Save Button -->
+
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/saveTripBtn"
                         android:layout_width="match_parent"
@@ -377,7 +377,7 @@
                         app:cornerRadius="16dp"
                         app:elevation="8dp"/>
 
-                    <!-- Progress Bar -->
+
                     <ProgressBar
                         android:id="@+id/progressBar"
                         android:layout_width="wrap_content"

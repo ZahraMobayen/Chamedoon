@@ -6,7 +6,7 @@
     android:background="@drawable/gradient_background"
     android:padding="16dp">
 
-    <!-- Glass Card Container for RecyclerView -->
+
     <androidx.cardview.widget.CardView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
@@ -26,7 +26,7 @@
 
     </androidx.cardview.widget.CardView>
 
-    <!-- Empty State Container -->
+
     <androidx.cardview.widget.CardView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -45,7 +45,7 @@
             android:gravity="center"
             android:background="@drawable/glass_card_background">
 
-            <!-- Empty State Icon -->
+
             <ImageView
                 android:layout_width="80dp"
                 android:layout_height="80dp"
